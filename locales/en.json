@@ -47,7 +47,7 @@
     },
     "pediatric": {
       "title": "Children's Dentistry",
-      "desc": "Treatment of decay in children, preventive measures (fissure sealants, fluoride) and building the habit of regular check-ups."
+      "desc": "Treatment of decay in children, preventive measures (fissure sealants and fluoride) and planning regular check-ups."
     },
     "cleaning": {
       "title": "Scaling & Cleaning",
@@ -63,7 +63,7 @@
     "title": "Dt. Muhammed Furkan Pazar",
     "role": "Dentist",
     "bio": "I graduated from the Faculty of Dentistry at İzmir Kâtip Çelebi University in 2021 and have been seeing patients in Taşucu ever since. In 2025 I opened my own practice, where I work alongside my assistant team.",
-    "bio2": "My work is treatment-focused; my priority is a conservative approach that respects the biology of the tooth and the surrounding tissues. I pay close attention to detail: the treatment plan is built together with the patient after an examination, going through the options and the reasoning behind them.",
+    "bio2": "The treatment plan is prepared after an examination; the available options and the reasons for them are explained to the patient. Where the tooth and surrounding tissues can be preserved, conservative options are considered and the next steps are decided together.",
     "fact_edu_label": "Education",
     "fact_edu": "İzmir Kâtip Çelebi University, Faculty of Dentistry, 2021",
     "fact_local_label": "In Taşucu",
@@ -79,7 +79,7 @@
     "eyebrow": "Approach",
     "title": "How We Work",
     "item1_title": "Hygiene & Sterilisation",
-    "item1_desc": "Instrument sterilisation and infection control are carried out for every patient according to current standards.",
+    "item1_desc": "Instrument sterilisation and infection-control procedures are used in the practice.",
     "item2_title": "Information & Consent",
     "item2_desc": "After the examination, the diagnosis, treatment options and process are explained clearly; decisions are made together with the patient.",
     "item3_title": "Diagnosis-Based Planning",
@@ -100,8 +100,8 @@
     "a4": "No. How long the effect lasts varies by person and depends on diet, tea, coffee and tobacco use, and oral care habits.",
     "q5": "When should my child first see a dentist?",
     "a5": "An introductory check-up is recommended soon after the first teeth come through. An early visit allows preventive care to be planned in good time.",
-    "q6": "Is communication in English or Russian possible?",
-    "a6": "Yes. Examinations, consultations and messaging are available in English, Russian and Turkish."
+    "q6": "Is Russian-language communication available in Taşucu or Silifke?",
+    "a6": "Yes. The dentist and assistant can communicate in Russian, Turkish and English; examinations, explanations and messaging are available in these languages."
   },
   "contact": {
     "eyebrow": "Contact",

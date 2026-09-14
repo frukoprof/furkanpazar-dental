@@ -47,7 +47,7 @@
     },
     "pediatric": {
       "title": "Çocuk Diş Hekimliği",
-      "desc": "Çocuklarda çürük tedavisi, koruyucu uygulamalar (fissür örtücü, flor) ve düzenli kontrol alışkanlığının kazandırılması."
+      "desc": "Çocuklarda çürük tedavisi, koruyucu uygulamalar (fissür örtücü, flor) ve düzenli kontrollerin planlanması."
     },
     "cleaning": {
       "title": "Diş Taşı Temizliği",
@@ -63,7 +63,7 @@
     "title": "Dt. Muhammed Furkan Pazar",
     "role": "Diş Hekimi",
     "bio": "2021 yılında İzmir Kâtip Çelebi Üniversitesi Diş Hekimliği Fakültesi'nden mezun oldum; o günden bu yana Taşucu'da hasta kabul ediyorum. 2025 yılında kendi muayenehanemi açtım; asistan ekibimle birlikte çalışıyorum.",
-    "bio2": "Tedavi odaklı çalışırım; önceliğim, dişin ve çevre dokuların biyolojisine saygılı, olabildiğince koruyucu bir yaklaşımdır. Ayrıntıya özen gösteririm: tedavi planını muayene sonrasında, seçenekleri gerekçeleriyle birlikte anlatarak hastayla birlikte kurarım.",
+    "bio2": "Tedavi planını muayene sonrasında oluştururum; mevcut seçenekleri ve gerekçelerini hastaya anlatırım. Dişin ve çevre dokuların korunabildiği durumlarda koruyucu seçenekler değerlendirilir ve sonraki adımlara birlikte karar verilir.",
     "fact_edu_label": "Mezuniyet",
     "fact_edu": "İzmir Kâtip Çelebi Üniversitesi Diş Hekimliği Fakültesi, 2021",
     "fact_local_label": "Taşucu'da",
@@ -79,7 +79,7 @@
     "eyebrow": "Yaklaşım",
     "title": "Çalışma İlkelerimiz",
     "item1_title": "Hijyen ve Sterilizasyon",
-    "item1_desc": "Alet sterilizasyonu ve enfeksiyon kontrolü, her hasta için güncel standartlara göre uygulanır.",
+    "item1_desc": "Muayenehanede alet sterilizasyonu ve enfeksiyon kontrol süreçleri uygulanır.",
     "item2_title": "Bilgilendirme ve Onam",
     "item2_desc": "Muayene sonrasında tanı, tedavi seçenekleri ve süreç açıkça anlatılır; tedaviye hastayla birlikte karar verilir.",
     "item3_title": "Tanıya Dayalı Planlama",
@@ -100,8 +100,8 @@
     "a4": "Kalıcı değildir. Etkinin süresi; beslenme, çay–kahve–sigara tüketimi ve ağız bakımı alışkanlıklarına bağlı olarak kişiden kişiye değişir.",
     "q5": "Çocuğumu ilk kez ne zaman diş hekimine getirmeliyim?",
     "a5": "İlk dişler sürdükten sonra, geç kalmadan bir tanışma muayenesi önerilir. Erken kontrol, koruyucu uygulamaların zamanında planlanmasını sağlar.",
-    "q6": "Rusça veya İngilizce iletişim mümkün mü?",
-    "a6": "Evet. Muayene, bilgilendirme ve mesajlaşma Türkçe, Rusça ve İngilizce yapılabilir."
+    "q6": "Silifke veya Taşucu'nda Rusça iletişim mümkün mü?",
+    "a6": "Evet. Muayenehanede diş hekimi ve asistan Türkçe, Rusça ve İngilizce iletişim kurabilir; muayene, bilgilendirme ve mesajlaşma bu dillerde yapılabilir."
   },
   "contact": {
     "eyebrow": "İletişim",

@@ -150,7 +150,10 @@ def structured_data(
                 "@type": "Dentist",
                 "@id": f"{BASE_URL}/#practice",
                 "name": "Dt. Muhammed Furkan Pazar",
-                "alternateName": "Diş Hekimi Muhammed Furkan Pazar",
+                "alternateName": [
+                    "Diş Hekimi Muhammed Furkan Pazar",
+                    "Стоматолог Мухаммед Фуркан Пазар",
+                ],
                 "url": f"{BASE_URL}/",
                 "image": f"{BASE_URL}/assets/photos/hekim.webp",
                 "telephone": "+905550514455",
