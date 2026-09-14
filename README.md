@@ -1,14 +1,14 @@
 # Dt. Muhammed Furkan Pazar — Klinik Web Sitesi
 
-Genel diş hekimliği muayenehanesi için üç dilli (TR / RU / EN), tamamen statik, tek sayfalık tanıtım ve bilgilendirme sitesi.
+Genel diş hekimliği muayenehanesi için üç dilli (TR / RU / EN), tamamen statik tanıtım ve bilgilendirme sitesi.
 
 > **Önemli:** Bu sitedeki her metin, sağlık hizmetlerinde tanıtım mevzuatına uygun olmak zorundadır.
 > Herhangi bir içerik değişikliğinden önce **[docs/COMPLIANCE.md](docs/COMPLIANCE.md)** okunmalıdır.
 
 ## Özellikler
 
-- **Üç dil:** Türkçe, Русский, English — `locales/*.json` dosyalarından client-side yüklenir; sayfa yapısı sabittir, yalnızca metin değişir.
-- **Otomatik dil:** İlk ziyarette tarayıcı diline göre açılır (RU→Rusça, TR→Türkçe, diğer→İngilizce); seçim `localStorage`'da hatırlanır.
+- **Üç taranabilir dil adresi:** Türkçe `/`, Русский `/ru/`, English `/en/`. Her sayfa metnin tamamını ilk HTML cevabında taşır; `hreflang`, canonical ve çok dilli sitemap ile ilişkilendirilir.
+- **Tek içerik kaynağı:** Metinler `locales/*.json` dosyalarında tutulur. `scripts/generate_site.py` statik dil sayfalarını ve yapılandırılmış veriyi üretir.
 - **Randevu formu yok:** İletişim, sabit (floating) WhatsApp ve Telegram butonları üzerinden (`wa.me` / `t.me`).
 - **Tamamen statik:** Backend yok, form submit yok, harici JS bağımlılığı yok. GitHub Pages'te barındırılır.
 - **Mobil öncelikli:** Tasarım önce dar ekran için yazılmıştır.
@@ -16,16 +16,21 @@ Genel diş hekimliği muayenehanesi için üç dilli (TR / RU / EN), tamamen sta
 ## Proje Yapısı
 
 ```
-├── index.html          # Tek sayfa — tüm bölümler
+├── index.html          # Türkçe çıktı + ortak yapısal şablon
+├── ru/index.html       # Üretilmiş Rusça sayfa
+├── en/index.html       # Üretilmiş İngilizce sayfa
 ├── css/
 │   └── style.css       # Tasarım sistemi (design tokens) + tüm stiller
 ├── js/
-│   └── i18n.js         # Dil yükleme/değiştirme mantığı
+│   └── ui.js           # Mobil menü ve küçük arayüz davranışları
 ├── locales/
 │   ├── tr.json         # Türkçe metinler
 │   ├── ru.json         # Rusça metinler
 │   └── en.json         # İngilizce metinler
 ├── assets/             # Logo (SVG), favicon, ikonlar
+├── scripts/
+│   ├── check_locales.py # Dil anahtarı eşitlik kontrolü
+│   └── generate_site.py # Statik dil sayfası + sitemap üretimi
 └── docs/
     ├── PLAN.md         # Faz planı ve durum
     ├── COMPLIANCE.md   # ⚠ Mevzuat uyum rehberi — içerik yazmadan önce OKU
@@ -34,7 +39,7 @@ Genel diş hekimliği muayenehanesi için üç dilli (TR / RU / EN), tamamen sta
 
 ## Yerelde Çalıştırma
 
-`fetch()` ile JSON yüklendiği için dosyayı doğrudan açmak yerine küçük bir sunucu gerekir:
+Kök bağlantıları doğru çözümlemek için küçük bir yerel sunucu kullanın:
 
 ```
 python -m http.server 8000
@@ -45,7 +50,9 @@ python -m http.server 8000
 
 1. Metin değişikliği → yalnızca `locales/` altındaki üç JSON dosyasını düzenle (üçü birden!).
 2. Yeni metnin [docs/COMPLIANCE.md](docs/COMPLIANCE.md) kurallarıyla çelişmediğini doğrula.
-3. Footer'daki "son güncelleme" tarihi `index.html` içinde güncellenir (mevzuat gereği zorunlu alan).
+3. `python scripts/check_locales.py` çalıştır.
+4. `python scripts/generate_site.py` ile dil sayfalarını, yapılandırılmış veriyi, footer tarihini ve sitemap'i üret.
+5. `python scripts/generate_site.py --check` ile üretilmiş dosyaların güncel olduğunu doğrula.
 
 ## İletişim Kanalları
 

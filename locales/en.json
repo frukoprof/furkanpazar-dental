@@ -5,6 +5,8 @@
   },
   "nav": {
     "skip": "Skip to content",
+    "label": "Site sections",
+    "language": "Language selection",
     "services": "Services",
     "doctor": "Dentist",
     "approach": "Approach",

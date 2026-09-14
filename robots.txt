@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
 
+# ChatGPT search and user-requested page visits
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 Sitemap: https://mfurkanpazar.com/sitemap.xml

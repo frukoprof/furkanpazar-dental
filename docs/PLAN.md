@@ -1,6 +1,6 @@
 # Proje Planı ve Durum
 
-Tek sayfalık, üç dilli, statik klinik sitesi. Her faz ayrı commit(ler) ile ilerler.
+Üç dilli, statik klinik sitesi. Her faz ayrı commit(ler) ile ilerler.
 
 ## Faz 0 — Temel ve Dokümantasyon ✅
 - [x] git init, GitHub public repo
@@ -46,9 +46,19 @@ Tek sayfalık, üç dilli, statik klinik sitesi. Her faz ayrı commit(ler) ile i
 - [x] JSON-LD `foundingDate` eklendi
 - [ ] Klinik içi galeri + ilk ziyaret bölümü (işlenmiş fotoğraflar masaüstünde hazır; kullanıcı onayı bekliyor)
 
-## Yayın Öncesi Bekleyenler (kullanıcı aksiyonu)
-- [ ] WhatsApp numarası → `index.html` içindeki `wa.me` linki
-- [ ] Telegram kullanıcı adı → `t.me` linki
-- [ ] Klinik telefon numarası (iletişim bölümü)
-- [ ] Hekim portre fotoğrafı (opsiyonel; eklenirse hasta içermeyen, yalın bir kare)
-- [ ] Cloudflare'den domain + Pages custom domain ayarı
+## Faz 6 — Çok Dilli Teknik SEO ve AI Taranabilirliği ✅
+- [x] Türkçe `/`, Rusça `/ru/`, İngilizce `/en/` için ayrı ve tam HTML çıktıları
+- [x] Taranabilir dil bağlantıları; karşılıklı `hreflang`, `x-default` ve self-canonical
+- [x] Locale JSON dosyalarından statik sayfa üreten `scripts/generate_site.py`
+- [x] Her dilde ilk HTML içinde `Dentist`, `Person`, `WebSite` ve `FAQPage` JSON-LD
+- [x] Üç URL ve dil alternatiflerini içeren sitemap; güncel `lastmod`
+- [x] OAI-SearchBot ve ChatGPT-User için açık tarama politikası
+- [x] Dile göre Open Graph/Twitter metinleri ve paylaşım görseli
+
+## Faz 7 — Arama Verisine Dayalı İçerik ve Yerel Varlık ⏳
+- [ ] Search Console son 6 ay sorgu/sayfa/ülke verisini incele
+- [ ] Google İşletme Profili kategori, saat, adres, telefon ve hizmet bilgilerini doğrula
+- [ ] Yandex Business kategori/saat bilgisini site ile eşleştir
+- [ ] Gerçek sorgulara göre mevzuata uygun TR/RU içerik önceliklerini belirle
+- [ ] Google, Bing ve Yandex'e yeni dil URL'lerini gönder; indeks durumunu takip et
+- [ ] İzin süresi dolan dış tanıtım içeriklerini kaldır veya nötr bilgi metnine dönüştür

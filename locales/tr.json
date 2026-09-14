@@ -5,6 +5,8 @@
   },
   "nav": {
     "skip": "İçeriğe geç",
+    "label": "Site bölümleri",
+    "language": "Dil seçimi",
     "services": "Hizmetler",
     "doctor": "Hekim",
     "approach": "Yaklaşım",
