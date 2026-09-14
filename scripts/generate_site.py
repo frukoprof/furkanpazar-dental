@@ -288,6 +288,11 @@ def render(source: str, language: str, locale: dict[str, Any], modified: str) ->
     document = replace_id_attribute(
         document, "og-locale-alt-2", "content", alternate_og_locales[1]
     )
+    map_url = (
+        "https://www.google.com/maps?q=Di%C5%9F+Hekimi+Muhammed+Furkan+PAZAR,"
+        f"+Ta%C5%9Fucu,+Silifke&ll=36.3225981,33.8816941&z=16&output=embed&hl={language}"
+    )
+    document = replace_id_attribute(document, "map-frame", "src", map_url)
     document = set_active_language(document, language)
 
     display_date = date.fromisoformat(modified).strftime("%d.%m.%Y")

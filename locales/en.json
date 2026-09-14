@@ -7,6 +7,7 @@
     "skip": "Skip to content",
     "label": "Site sections",
     "language": "Language selection",
+    "menu": "Menu",
     "services": "Services",
     "doctor": "Dentist",
     "approach": "Approach",
@@ -132,6 +133,7 @@
     "rights": "All rights reserved."
   },
   "floating": {
+    "label": "Contact",
     "whatsapp": "Message on WhatsApp",
     "telegram": "Message on Telegram"
   }

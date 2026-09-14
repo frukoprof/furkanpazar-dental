@@ -7,6 +7,7 @@
     "skip": "İçeriğe geç",
     "label": "Site bölümleri",
     "language": "Dil seçimi",
+    "menu": "Menü",
     "services": "Hizmetler",
     "doctor": "Hekim",
     "approach": "Yaklaşım",
@@ -132,6 +133,7 @@
     "rights": "Tüm hakları saklıdır."
   },
   "floating": {
+    "label": "İletişim",
     "whatsapp": "WhatsApp ile yazın",
     "telegram": "Telegram ile yazın"
   }

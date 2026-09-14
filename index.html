@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/style.css?v=20260914-1">
 
-  <script src="/js/ui.js" defer></script>
+  <script src="/js/ui.js?v=20260914-1" defer></script>
 </head>
 <body>
 
@@ -153,7 +153,7 @@
             <svg class="flag" aria-hidden="true"><use href="#flag-en"/></svg><span>EN</span>
           </a>
         </nav>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menü" data-i18n-attr="aria-label:nav.menu">
           <span></span><span></span>
         </button>
       </div>
@@ -379,7 +379,7 @@
           </div>
 
           <div class="contact-map">
-            <iframe
+            <iframe id="map-frame"
               src="https://www.google.com/maps?q=Di%C5%9F+Hekimi+Muhammed+Furkan+PAZAR,+Ta%C5%9Fucu,+Silifke&amp;ll=36.3225981,33.8816941&amp;z=16&amp;output=embed&amp;hl=tr"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
@@ -409,7 +409,7 @@
   </footer>
 
   <!-- ═══ Floating contact buttons ═══ -->
-  <div class="floating" aria-label="Contact">
+  <div class="floating" aria-label="İletişim" data-i18n-attr="aria-label:floating.label">
     <a class="float-btn" href="https://wa.me/905550514455" target="_blank" rel="noopener" data-i18n-attr="aria-label:floating.whatsapp;title:floating.whatsapp" aria-label="WhatsApp ile yazın" title="WhatsApp ile yazın">
       <svg aria-hidden="true"><use href="#ic-whatsapp"/></svg>
     </a>
