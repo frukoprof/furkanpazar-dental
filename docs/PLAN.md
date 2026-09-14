@@ -54,6 +54,7 @@
 - [x] Üç URL ve dil alternatiflerini içeren sitemap; güncel `lastmod`
 - [x] OAI-SearchBot ve ChatGPT-User için açık tarama politikası
 - [x] Dile göre Open Graph/Twitter metinleri ve paylaşım görseli
+- [x] Doğrulanan muayenehane telefonunun görünür ve aranabilir `tel:` bağlantısı
 
 ## Faz 7 — Arama Verisine Dayalı İçerik ve Yerel Varlık ⏳
 - [ ] Search Console son 6 ay sorgu/sayfa/ülke verisini incele

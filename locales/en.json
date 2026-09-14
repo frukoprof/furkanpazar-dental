@@ -109,6 +109,8 @@
     "title": "Address & Opening Hours",
     "address_label": "Address",
     "address": "Taşucu Neighborhood, Fevzi Paşa Street, No: 22A/A, Silifke / Mersin",
+    "phone_label": "Phone",
+    "phone": "+90 555 051 44 55",
     "hours_label": "Opening Hours",
     "day_mon": "Monday",
     "day_tue": "Tuesday",
