@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /cdn-cgi/l/email-protection
 Allow: /
 
 # ChatGPT search and user-requested page visits
